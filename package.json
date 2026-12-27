@@ -1,0 +1,17 @@
+{
+  "name": "digital-portfolio-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Digital Portfolio with Split-Screen Profile & AI Q&A Popup",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start"
+  }
+}
